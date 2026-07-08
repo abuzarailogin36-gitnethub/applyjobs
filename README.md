@@ -1,5 +1,6 @@
 Apply for jobs directly on company websites and whichever job sites AI tools are allowed to auto-apply 
 Salary range: $140,000+
+Phone: 972-372-4805
 Job type: Fulltime Or Contract OR Part time
 Sex: Male
 Date of Birth: Aug-09-1982
