@@ -1,23 +1,28 @@
 # GHL Sub-Account Demo Kit — Master Setup Guide
 
-**Agency:** Folosure (white-labeled GoHighLevel — `desk.folosure.com`)
+**Agency:** _(new GHL account — fill in your white-label domain when configured)_
 **Prepared:** 2026-07-24
-**What's in this kit:** 300 realistic, DFW-localized sample leads (60 per vertical) formatted for GoHighLevel contact import, plus per-industry pipeline/tag/automation blueprints and a click-through demo for pitching local business owners.
+**Delivery method:** manual CSV import (drag-drop into each sub-account)
+**What's in this kit:** 300 realistic, DFW-localized sample leads (60 per vertical) formatted for GoHighLevel contact import, plus per-industry pipeline/tag/custom-field blueprints and a click-through demo for pitching local business owners.
+
+> **Note:** These CSVs are account-agnostic — they import into ANY GHL account
+> unchanged. The prior account was disconnected; no old-account IDs or domains
+> are referenced anywhere in this kit.
 
 ---
 
 ## 1. The five verticals & their files
 
-| # | Vertical | Import file | Leads | Sub-account |
-|---|----------|-------------|-------|-------------|
-| 1 | Auto Repair | `csv-imports/1_auto_repair_leads.csv` | 60 | **Dallas Car Mechanic** — `xdiajg9rKcDkCBADb59A` |
-| 2 | Hair Salon | `csv-imports/2_hair_salon_leads.csv` | 60 | _(create)_ |
-| 3 | Nail Salon | `csv-imports/3_nail_salon_leads.csv` | 60 | _(create)_ |
-| 4 | Insurance Agency | `csv-imports/4_insurance_agency_leads.csv` | 60 | _(create)_ |
-| 5 | Real Estate / Land Wholesaling | `csv-imports/5_real_estate_land_leads.csv` | 60 | _(create)_ |
+| # | Vertical | Import file | Leads | New sub-account name |
+|---|----------|-------------|-------|----------------------|
+| 1 | Auto Repair | `csv-imports/1_auto_repair_leads.csv` | 60 | _(create in new account)_ |
+| 2 | Hair Salon | `csv-imports/2_hair_salon_leads.csv` | 60 | _(create in new account)_ |
+| 3 | Nail Salon | `csv-imports/3_nail_salon_leads.csv` | 60 | _(create in new account)_ |
+| 4 | Insurance Agency | `csv-imports/4_insurance_agency_leads.csv` | 60 | _(create in new account)_ |
+| 5 | Real Estate / Land Wholesaling | `csv-imports/5_real_estate_land_leads.csv` | 60 | _(create in new account)_ |
 
-> The Dallas Car Mechanic sub-account already exists (you shared its dashboard).
-> `1_auto_repair_leads.csv` is the file that goes into it.
+> In your new GHL account, create a sub-account per vertical, then import the
+> matching numbered CSV into each one (step 2 below).
 
 ---
 
@@ -78,17 +83,20 @@ Use these to demo: "Watch — I filter every *hot* + *renewal-90d* lead and fire
 
 ---
 
-## 6. Optional: fully automated (API) path
+## 6. Optional: fully automated (API) path — for later
 
-If you'd rather not drag-drop, create a **Private Integration token** in the agency
-(Settings → Private Integrations) scoped to Contacts + Opportunities, share it, and
-the same 300 leads plus Opportunity cards can be pushed into each sub-account
-programmatically — including the pipeline cards that CSV import can't create on its own.
+Current delivery method is **manual CSV import** (this guide). If you later want to
+skip drag-drop, the same 300 leads + Opportunity cards can be pushed programmatically
+with a **Private Integration token** (new account → Settings → Private Integrations,
+scoped to Contacts + Opportunities). Note: this must be run from a machine that can
+reach the GHL API — not from the Claude Code cloud container, which is network-blocked
+from GHL.
 
 ---
 
 ## 7. Suggested onboarding order
 
-1. **Dallas Car Mechanic** (exists) → import `1_auto_repair_leads.csv`, build Service Pipeline, run the demo talk-track.
-2. Clone that setup for Hair Salon, Nail Salon, Insurance, Real Estate as you sign each client.
+1. In the **new GHL account**, create the first sub-account (e.g. Auto Repair) →
+   import `1_auto_repair_leads.csv`, build the Service Pipeline, run the demo talk-track.
+2. Repeat for Hair Salon, Nail Salon, Insurance, and Real Estate as you sign each client.
 3. Use the **interactive demo** (`demo/`) in the actual sales meeting.
