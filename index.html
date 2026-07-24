@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mir M. Ali — Program Manager & Land Developer</title>
+  <meta name="description" content="Mir M. Ali (PMP, CSM, SAFe) — Program & Project Manager and Land Developer. 18+ years leading enterprise delivery, digital transformation, and a $20M+ real estate portfolio across DFW." />
+  <style>
+    :root {
+      --bg: #ffffff;
+      --surface: #f6f7f9;
+      --text: #1a1d21;
+      --muted: #565d66;
+      --accent: #1f6feb;
+      --accent-soft: #e7f0ff;
+      --border: #e4e7eb;
+      --shadow: 0 1px 3px rgba(0,0,0,.06), 0 8px 24px rgba(0,0,0,.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0d1117;
+        --surface: #161b22;
+        --text: #e6edf3;
+        --muted: #9aa5b1;
+        --accent: #58a6ff;
+        --accent-soft: #12233d;
+        --border: #262d36;
+        --shadow: 0 1px 3px rgba(0,0,0,.4), 0 8px 24px rgba(0,0,0,.35);
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header / hero */
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 72px 0 56px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: 13px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 12px; border-radius: 999px; margin-bottom: 18px;
+    }
+    h1 { font-size: clamp(2rem, 5vw, 2.8rem); line-height: 1.15; letter-spacing: -.02em; }
+    .tagline { font-size: clamp(1.05rem, 2.5vw, 1.3rem); color: var(--muted); margin-top: 12px; font-weight: 500; }
+    .lead { margin-top: 20px; max-width: 640px; color: var(--muted); }
+    .cta { margin-top: 28px; display: flex; flex-wrap: wrap; gap: 12px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 11px 20px; border-radius: 10px; font-weight: 600; font-size: 15px;
+      border: 1px solid var(--border); background: var(--bg); color: var(--text);
+    }
+    .btn:hover { text-decoration: none; border-color: var(--accent); }
+    .btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+    .btn.primary:hover { filter: brightness(1.08); }
+
+    /* Sections */
+    section { padding: 56px 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 1.4rem; letter-spacing: -.01em; margin-bottom: 28px; }
+
+    /* Skills */
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip {
+      font-size: 14px; color: var(--text);
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 7px 14px; border-radius: 8px;
+    }
+
+    /* Experience timeline */
+    .job { position: relative; padding: 0 0 32px 24px; border-left: 2px solid var(--border); }
+    .job:last-child { padding-bottom: 0; }
+    .job::before {
+      content: ""; position: absolute; left: -7px; top: 4px;
+      width: 12px; height: 12px; border-radius: 50%;
+      background: var(--accent); border: 2px solid var(--bg);
+    }
+    .job h3 { font-size: 1.08rem; }
+    .job .org { color: var(--muted); font-weight: 500; margin-top: 2px; }
+    .job .when { font-size: 13px; color: var(--muted); margin-top: 2px; }
+    .job ul { margin: 12px 0 0 18px; color: var(--muted); }
+    .job li { margin-bottom: 6px; }
+
+    /* Stats */
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 16px; }
+    .stat { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 22px; text-align: center; }
+    .stat .num { font-size: 1.8rem; font-weight: 700; color: var(--accent); letter-spacing: -.02em; }
+    .stat .label { font-size: 14px; color: var(--muted); margin-top: 4px; }
+
+    /* Contact */
+    .contact-links { display: flex; flex-wrap: wrap; gap: 14px; }
+    .contact-links .btn { background: var(--surface); }
+
+    footer { padding: 32px 0; text-align: center; color: var(--muted); font-size: 14px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <span class="eyebrow">Plano, TX · Open to opportunities</span>
+      <h1>Mir M. Ali</h1>
+      <p class="tagline">Program &amp; Project Manager · Land Developer — PMP, CSM, SAFe</p>
+      <p class="lead">
+        18+ years leading enterprise program delivery, agile transformation, and digital/AI initiatives
+        across financial services, healthcare, and logistics — paired with hands-on ownership of a
+        $20M+ real estate land-development portfolio across DFW.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:mirali36@gmail.com">Get in touch</a>
+        <a class="btn" href="tel:+19723724805">972-372-4805</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section id="stats">
+      <div class="stats">
+        <div class="stat"><div class="num">18+</div><div class="label">Years of experience</div></div>
+        <div class="stat"><div class="num">$20M+</div><div class="label">Capital raised &amp; deployed</div></div>
+        <div class="stat"><div class="num">450+</div><div class="label">Acres under development</div></div>
+        <div class="stat"><div class="num">3</div><div class="label">Certifications (PMP·CSM·SAFe)</div></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About</h2>
+      <p style="color:var(--muted); max-width:660px;">
+        Senior program and transformation leader who breaks down complex problems, builds financial
+        models, sizes opportunities, and delivers multi-workstream programs. Recent work spans AI-agent
+        and CRM automation workflows for business execution, cloud platform transformation, and full-cycle
+        land development — from site identification and feasibility through entitlement, platting, and
+        disposition. Comfortable coordinating engineers, municipalities, attorneys, investors, and
+        distributed offshore teams while keeping initiatives on schedule and stakeholders informed.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills &amp; Expertise</h2>
+      <div class="chips">
+        <span class="chip">Program &amp; Portfolio Management</span>
+        <span class="chip">Agile · Scrum · Kanban · SAFe</span>
+        <span class="chip">Digital &amp; AI Transformation</span>
+        <span class="chip">AI Agents &amp; CRM Automation</span>
+        <span class="chip">Financial Modeling / IRR &amp; ROI</span>
+        <span class="chip">Stakeholder &amp; Executive Communication</span>
+        <span class="chip">Risk, Issue &amp; Change Management</span>
+        <span class="chip">Cloud Platform (Azure) &amp; CI/CD</span>
+        <span class="chip">Data &amp; Analytics · KPI Frameworks</span>
+        <span class="chip">Land Acquisition &amp; Entitlement</span>
+        <span class="chip">JV Structuring &amp; Underwriting</span>
+        <span class="chip">Offshore / Distributed Teams</span>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <div class="job">
+        <h3>Principal — Land Developer &amp; Strategy / Investments</h3>
+        <div class="org">New Door Investments LLC — Dallas / Plano, TX</div>
+        <div class="when">2019 – Present</div>
+        <ul>
+          <li>Operate a DFW-focused land development company with an active $20M+ portfolio across Texas and Oklahoma, managing acquisition, entitlement, engineering, investor relations, and exit execution.</li>
+          <li>Assembled and manage a 5-project, 450+ acre portfolio, including a 143-acre / 660-lot SFH subdivision and a 72-acre estate-lot project in Collin County.</li>
+          <li>Built acquisition underwriting models (IRR, ROI, absorption, exit scenarios) and raised $20M+ in private equity through investor decks and structured deal packages.</li>
+          <li>Rolled out AI agents, prompt-driven research workflows, and CRM automation (GoHighLevel) to streamline due diligence, acquisition, and investor reporting.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Technical Project Manager — Enterprise Transformation</h3>
+        <div class="org">Northern Trust — Chicago, IL</div>
+        <div class="when">May 2021 – May 2024</div>
+        <ul>
+          <li>Managed multiple concurrent infrastructure, security, and maintenance projects within the Omnium IT PMO.</li>
+          <li>Built executive roadmaps, dependency matrices, and value-tracking dashboards for C-suite governance.</li>
+          <li>Led root-cause analysis and opportunity sizing to prioritize remediation investments; completed HTTP→HTTPS API migration.</li>
+        </ul>
+      </div>
+
+      <div class="job">
+        <h3>Program / Project Manager — Delivery &amp; Digital Transformation</h3>
+        <div class="org">Financial Services · Healthcare · Logistics</div>
+        <div class="when">2006 – 2021</div>
+        <ul>
+          <li>Led client delivery and program governance across regulated industries, including a State of Nevada Health Insurance Exchange program.</li>
+          <li>Scaled agile teams and delivery environments (Scrum, Kanban, SAFe, CI/CD) across custom software and cloud infrastructure programs.</li>
+          <li>Owned contracts, budgets, and P&amp;L for multi-million-dollar portfolios with transparent executive-level communication.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="contact-links">
+        <a class="btn" href="mailto:mirali36@gmail.com">✉ mirali36@gmail.com</a>
+        <a class="btn" href="tel:+19723724805">☎ 972-372-4805</a>
+        <span class="btn" style="cursor:default;">📍 Plano, TX 75094</span>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© <span id="year"></span> Mir M. Ali · PMP · CSM · SAFe</div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
